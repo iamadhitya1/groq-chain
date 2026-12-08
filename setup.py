@@ -2,7 +2,7 @@ from setuptools import setup, find_packages
 
 setup(
     name="groq-chain",
-    version="1.0.1",
+    version="1.0.2",
     author="M. Adhitya",
     author_email="adhitya5119@gmail.com",
     description="Dead-simple Groq LLM chaining in Python. Chain prompts with .step() — no LangChain needed.",
